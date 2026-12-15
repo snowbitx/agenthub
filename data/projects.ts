@@ -3173,4 +3173,16 @@ export const projects: ProjectMeta[] = [
     tags: ['testing', 'regression', 'mcp', 'agent-skills'],
     addedAt: '2026-10-04',
   }),
+  defineProjectMeta({
+    slug: 'celery-bsc',
+    name: 'Celery',
+    description: '在 BNB Chain 玩像素卡牌游戏，可用 Binance Agentic Wallet 查报价、集卡和升级。符合条件的地址首次抽一张 Standard 免卡价，仍需用 BNB 支付结算预付款和网络 Gas。随机抽卡受理后不可退款。',
+    category: 'integrations',
+    kind: 'skill',
+    repo: 'https://github.com/celery-pub/celery-agent',
+    sourcePath: 'public/agent/celery',
+    author: 'celery-pub',
+    tags: ['BNB Chain', 'Binance Agentic Wallet', 'Agent ID', 'card game', 'MCP', '抽卡'],
+    addedAt: '2026-12-15',
+  }),
 ]
