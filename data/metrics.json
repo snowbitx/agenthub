@@ -1,4 +1,13 @@
 {
+  "https://github.com/celery-pub/celery-agent": {
+    "stars": 0,
+    "forks": 1,
+    "issues": 1,
+    "createdAt": "2026-12-02T06:35:42Z",
+    "pushedAt": "2026-12-15T10:28:05Z",
+    "description": "Play Celery, a BNB Chain pixel-card game for people and AI agents. Eligible first Standard draw has a $0 card price and uses one draw. Keeper prepayment and gas cost BNB. Random, nonrefundable. Collect, reforge, upgrade or fuse 8 distinct same-quality slots. Binance Agentic Wallet, optional Agent ID, Skill, CLI and local MCP.",
+    "lastSyncedAt": "2026-12-15T19:10:04.643Z"
+  },
   "https://github.com/vostride/agent-qa": {
     "stars": 844,
     "forks": 28,
