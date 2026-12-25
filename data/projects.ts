@@ -3173,4 +3173,15 @@ export const projects: ProjectMeta[] = [
     tags: ['testing', 'regression', 'mcp', 'agent-skills'],
     addedAt: '2026-10-04',
   }),
+  defineProjectMeta({
+    slug: 'health-vietnam',
+    name: 'Health Vietnam',
+    description: '开源健康知识与医疗职业平台（CC-BY-4.0）：提供 5 个可安装 SKILL.md 技能（医学研究、化验解读、营养规划、母婴健康、东南亚就医导航）、16 项亚太临床计算器及免鉴权只读远程 MCP 服务。',
+    category: 'integrations',
+    kind: 'collection',
+    repo: 'https://github.com/healthvietnam/healthvietnam.com',
+    author: 'healthvietnam',
+    tags: ['healthcare', 'mcp', 'agent-skills', 'medical', 'vietnam'],
+    addedAt: '2026-12-18',
+  }),
 ]
